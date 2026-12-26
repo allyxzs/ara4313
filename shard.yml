@@ -1,0 +1,7 @@
+name: ara4313
+version: 1.0.0
+description: ARA 4313 Guide Animation screen agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
